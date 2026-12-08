@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Basic and premium notification stack UI built with HTML, CSS and JavaScript.">
+<title>Notification Stack UI Upgrade</title>
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<main class="page">
+  <header class="hero">
+    <h1>NOTIFICATION STACK UI UPGRADE</h1>
+    <p>HTML | CSS | JS</p>
+  </header>
+
+  <section class="panel basic-panel" aria-labelledby="basic-title">
+    <h2 id="basic-title">Basic Notification Stack</h2>
+    <div class="notification-list" id="basic-stack">
+      <article class="notification basic-notification">
+        <div class="notification-icon mail" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M3 6.5h18v11H3z"/><path d="m3.5 7 8.5 6 8.5-6"/></svg></div>
+        <div class="notification-content"><h3>New Message</h3><p>You have a new message from John.</p></div>
+        <time>2m ago</time><button class="notification-close" aria-label="Dismiss notification">×</button>
+      </article>
+      <article class="notification basic-notification">
+        <div class="notification-icon heart" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20.8 8.8c0 4.2-8.8 10-8.8 10s-8.8-5.8-8.8-10A4.8 4.8 0 0 1 12 6.1a4.8 4.8 0 0 1 8.8 2.7Z"/></svg></div>
+        <div class="notification-content"><h3>Someone Liked Your Post</h3><p>Alex liked your photo.</p></div>
+        <time>5m ago</time><button class="notification-close" aria-label="Dismiss notification">×</button>
+      </article>
+    </div>
+  </section>
+
+  <section class="panel premium-panel" aria-labelledby="premium-title">
+    <h2 id="premium-title">Premium Notification Stack</h2>
+    <div class="premium-stage">
+      <button class="stack-count" id="stack-count" aria-label="Show remaining notifications">+2</button>
+      <div class="stack-cards" id="premium-stack">
+        <article class="stack-card stack-back back-two">
+          <div class="notification-icon user" aria-hidden="true">♙</div><div class="notification-content"><h3>New Follower</h3><p>Mike started following you.</p></div><button class="notification-close" aria-label="Dismiss notification">×</button>
+        </article>
+        <article class="stack-card stack-back back-one">
+          <div class="notification-icon comment" aria-hidden="true">▤</div><div class="notification-content"><h3>New Comment</h3><p>Sarah commented on your post.</p></div><button class="notification-close" aria-label="Dismiss notification">×</button>
+        </article>
+        <article class="stack-card stack-front">
+          <div class="notification-icon heart" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M20.8 8.8c0 4.2-8.8 10-8.8 10s-8.8-5.8-8.8-10A4.8 4.8 0 0 1 12 6.1a4.8 4.8 0 0 1 8.8 2.7Z"/></svg></div>
+          <div class="notification-content"><h3>Someone Liked Your Post</h3><p>Alex liked your photo.</p></div><time>5m ago</time>
+          <button class="notification-close" aria-label="Dismiss notification">×</button>
+        </article>
+      </div>
+      <div class="stack-dots" id="stack-dots" aria-label="Notification stack position">
+        <button class="dot active" aria-label="Show notification 1"></button><button class="dot" aria-label="Show notification 2"></button><button class="dot" aria-label="Show notification 3"></button>
+      </div>
+    </div>
+  </section>
+  <footer>FOLLOW FOR MORE UI INSPIRATION</footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</main>
+<script src="js/app.js"></script>
+</body></html>
